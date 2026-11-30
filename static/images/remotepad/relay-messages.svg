@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 588" width="900" height="588" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5">
+<title>Messages between the RemotePad host, the relay and a tablet</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#33414f"/></marker></defs>
+<rect width="900" height="588" rx="12" fill="#f4f6f9"/>
+<rect x="50" y="20" width="160" height="40" rx="8" fill="#e3f0fc" stroke="#0b6bcb"/><text x="130" y="45" text-anchor="middle" font-weight="700" fill="#1d2733">RemotePad host</text>
+<path d="M130 60V574" stroke="#9aa7b4" stroke-dasharray="4 4"/>
+<rect x="370" y="20" width="160" height="40" rx="8" fill="#fff4e8" stroke="#f6821f"/><text x="450" y="45" text-anchor="middle" font-weight="700" fill="#1d2733">Relay (Room object)</text>
+<path d="M450 60V574" stroke="#9aa7b4" stroke-dasharray="4 4"/>
+<rect x="690" y="20" width="160" height="40" rx="8" fill="#eef2f6" stroke="#9aa7b4"/><text x="770" y="45" text-anchor="middle" font-weight="700" fill="#1d2733">Tablet browser</text>
+<path d="M770 60V574" stroke="#9aa7b4" stroke-dasharray="4 4"/>
+<path d="M130 118H450" stroke="#33414f" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="290.0" y="110" text-anchor="middle" fill="#1d2733">wss /ws/ROOM?role=host</text>
+<path d="M130 164H450" stroke="#33414f" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="290.0" y="156" text-anchor="middle" fill="#1d2733">auth { secret }  (the first host sets the room secret)</text>
+<path d="M450 210H130" stroke="#33414f" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<text x="290.0" y="202" text-anchor="middle" fill="#1d2733">auth_ok</text>
+<path d="M770 256H450" stroke="#33414f" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="610.0" y="248" text-anchor="middle" fill="#1d2733">GET /r/ROOM  (the page; the secret in the # part is not sent)</text>
+<path d="M770 302H450" stroke="#33414f" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="610.0" y="294" text-anchor="middle" fill="#1d2733">wss /ws/ROOM?role=client, then auth { secret }</text>
+<path d="M450 348H770" stroke="#33414f" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<text x="610.0" y="340" text-anchor="middle" fill="#1d2733">auth_ok, host_online</text>
+<path d="M450 394H130" stroke="#33414f" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<text x="290.0" y="386" text-anchor="middle" fill="#1d2733">client_joined { client: id }</text>
+<path d="M130 440H770" stroke="#33414f" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="450.0" y="432" text-anchor="middle" fill="#1d2733">hello { instanceId }  (to: id)</text>
+<path d="M770 486H130" stroke="#33414f" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="450.0" y="478" text-anchor="middle" fill="#1d2733">drawmovebatch every 50 ms  (relay adds client: id)</text>
+<path d="M130 532H770" stroke="#33414f" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="450.0" y="524" text-anchor="middle" fill="#1d2733">screen capture { to: id } + binary image frame: that tablet only</text>
+</svg>

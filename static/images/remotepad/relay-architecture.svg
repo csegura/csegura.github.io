@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">
+  <title>RemotePad architecture: LAN mode and Internet mode through the relay</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#33414f"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b6bcb"/></marker>
+  </defs>
+  <rect width="900" height="430" rx="12" fill="#f4f6f9"/>
+
+  <rect x="20" y="40" width="270" height="290" rx="10" fill="#fff" stroke="#9aa7b4"/>
+  <text x="36" y="64" font-weight="700" fill="#1d2733">Your PC (Windows or Linux)</text>
+  <rect x="40" y="82" width="230" height="64" rx="8" fill="#eef2f6" stroke="#9aa7b4"/>
+  <text x="155" y="108" text-anchor="middle" fill="#1d2733">Target window or monitor</text>
+  <text x="155" y="128" text-anchor="middle" fill="#55626f" font-size="12">+ transparent drawing overlay</text>
+  <rect x="40" y="186" width="230" height="124" rx="8" fill="#e3f0fc" stroke="#0b6bcb"/>
+  <text x="155" y="212" text-anchor="middle" font-weight="700" fill="#0b4f95">RemotePad host (C++20)</text>
+  <text x="155" y="236" text-anchor="middle" fill="#1d2733" font-size="12.5">LAN WebSocket server :50005</text>
+  <text x="155" y="256" text-anchor="middle" fill="#1d2733" font-size="12.5">RelayClient (outbound wss)</text>
+  <text x="155" y="276" text-anchor="middle" fill="#1d2733" font-size="12.5">screen capture, strokes, history</text>
+  <path d="M155 186V148" stroke="#33414f" stroke-width="1.6" marker-end="url(#a)" marker-start="url(#a)"/>
+
+  <rect x="350" y="40" width="250" height="290" rx="10" fill="#fff" stroke="#f6821f"/>
+  <text x="366" y="64" font-weight="700" fill="#1d2733">Cloudflare Workers (Free)</text>
+  <rect x="370" y="84" width="210" height="62" rx="8" fill="#fff4e8" stroke="#f6821f"/>
+  <text x="475" y="110" text-anchor="middle" font-weight="700" fill="#8a4a0b">Worker</text>
+  <text x="475" y="130" text-anchor="middle" fill="#1d2733" font-size="12.5">checks the room id, routes</text>
+  <rect x="370" y="186" width="210" height="124" rx="8" fill="#fff4e8" stroke="#f6821f"/>
+  <text x="475" y="212" text-anchor="middle" font-weight="700" fill="#8a4a0b">Room Durable Object</text>
+  <text x="475" y="236" text-anchor="middle" fill="#1d2733" font-size="12.5">one per room, SQLite storage</text>
+  <text x="475" y="256" text-anchor="middle" fill="#1d2733" font-size="12.5">1 host + N tablets</text>
+  <text x="475" y="276" text-anchor="middle" fill="#1d2733" font-size="12.5">forwards messages only</text>
+  <path d="M475 146V186" stroke="#33414f" stroke-width="1.6" marker-end="url(#a)"/>
+
+  <rect x="660" y="40" width="220" height="290" rx="10" fill="#fff" stroke="#9aa7b4"/>
+  <text x="676" y="64" font-weight="700" fill="#1d2733">Tablets and phones</text>
+  <rect x="680" y="84" width="180" height="62" rx="8" fill="#eef2f6" stroke="#9aa7b4"/>
+  <text x="770" y="110" text-anchor="middle" fill="#1d2733">Browser tab</text>
+  <text x="770" y="130" text-anchor="middle" fill="#55626f" font-size="12">canvas, pen, colours</text>
+  <rect x="680" y="186" width="180" height="62" rx="8" fill="#eef2f6" stroke="#9aa7b4"/>
+  <text x="770" y="212" text-anchor="middle" fill="#1d2733">Another tablet</text>
+  <text x="770" y="232" text-anchor="middle" fill="#55626f" font-size="12">same room, same secret</text>
+
+  <path d="M270 270H370" stroke="#0b6bcb" stroke-width="2" marker-end="url(#b)"/>
+  <text x="320" y="262" text-anchor="middle" fill="#0b4f95" font-size="12">wss, out</text>
+  <path d="M580 115H680" stroke="#0b6bcb" stroke-width="2" marker-end="url(#b)" marker-start="url(#b)"/>
+  <text x="630" y="107" text-anchor="middle" fill="#0b4f95" font-size="12">wss</text>
+  <path d="M580 217H680" stroke="#0b6bcb" stroke-width="2" marker-end="url(#b)" marker-start="url(#b)"/>
+  <text x="630" y="209" text-anchor="middle" fill="#0b4f95" font-size="12">wss</text>
+
+  <path d="M155 330V372H770V330" fill="none" stroke="#33414f" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#a)" marker-start="url(#a)"/>
+  <text x="462" y="364" text-anchor="middle" fill="#1d2733">LAN mode: http://PC-IP:50005 (direct, nothing leaves the network)</text>
+  <text x="450" y="406" text-anchor="middle" fill="#0b4f95">Internet mode: both sides connect out to the relay, so the PC needs no open port</text>
+</svg>
