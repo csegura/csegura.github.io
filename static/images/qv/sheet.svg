@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 952 280" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14">
+<rect width="100%" height="100%" rx="8" fill="#1c1c1c"/>
+<rect x="14.0" y="14" width="33.6" height="18" fill="#5fafff"/>
+<text x="14.0" y="27.5" fill="#000000" textLength="33.6" xml:space="preserve" font-weight="bold"> qv </text>
+<rect x="47.6" y="14" width="890.4" height="18" fill="#303030"/>
+<text x="47.6" y="27.5" fill="#d0d0d0" textLength="890.4" xml:space="preserve"> budget.csv                                                                                               </text>
+<rect x="14.0" y="32" width="924.0" height="18" fill="#4e4e4e"/>
+<text x="14.0" y="45.5" fill="#ffffff" textLength="924.0" xml:space="preserve"> A3  Flights                                                                                                  </text>
+<rect x="56.0" y="50" width="84.0" height="18" fill="#005f87"/>
+<text x="56.0" y="63.5" fill="#ffffff" textLength="84.0" xml:space="preserve">    A     </text>
+<text x="140.0" y="63.5" fill="#5fafff" textLength="798.0" xml:space="preserve">    B         C         D         E         F         G         H         I         J         K</text>
+<text x="14.0" y="81.5" fill="#808080" textLength="42.0" xml:space="preserve">   1 </text>
+<text x="56.0" y="81.5" fill="#d0d0d0" textLength="882.0" xml:space="preserve">Item      Nights o… Price     Total                                                                      </text>
+<text x="14.0" y="99.5" fill="#808080" textLength="42.0" xml:space="preserve">   2 </text>
+<text x="56.0" y="99.5" fill="#d0d0d0" textLength="84.0" xml:space="preserve">Hotel     </text>
+<text x="140.0" y="99.5" fill="#87d7af" textLength="168.0" xml:space="preserve">     4.00     96.00 </text>
+<text x="308.0" y="99.5" fill="#ffaf00" textLength="84.0" xml:space="preserve">   384.00 </text>
+<rect x="14.0" y="104" width="42.0" height="18" fill="#005f87"/>
+<text x="14.0" y="117.5" fill="#ffffff" textLength="42.0" xml:space="preserve">   3 </text>
+<rect x="56.0" y="104" width="84.0" height="18" fill="#005f87"/>
+<text x="56.0" y="117.5" fill="#ffffff" textLength="84.0" xml:space="preserve" font-weight="bold">Flights   </text>
+<text x="140.0" y="117.5" fill="#87d7af" textLength="168.0" xml:space="preserve">     2.00    118.50 </text>
+<text x="308.0" y="117.5" fill="#ffaf00" textLength="84.0" xml:space="preserve">   237.00 </text>
+<text x="14.0" y="135.5" fill="#808080" textLength="42.0" xml:space="preserve">   4 </text>
+<text x="56.0" y="135.5" fill="#d0d0d0" textLength="84.0" xml:space="preserve">Train to… </text>
+<text x="140.0" y="135.5" fill="#87d7af" textLength="168.0" xml:space="preserve">     2.00      4.60 </text>
+<text x="308.0" y="135.5" fill="#ffaf00" textLength="84.0" xml:space="preserve">     9.20 </text>
+<text x="14.0" y="153.5" fill="#808080" textLength="42.0" xml:space="preserve">   5 </text>
+<text x="56.0" y="153.5" fill="#d0d0d0" textLength="84.0" xml:space="preserve">Tram tour </text>
+<text x="140.0" y="153.5" fill="#87d7af" textLength="168.0" xml:space="preserve">     2.00     22.00 </text>
+<text x="308.0" y="153.5" fill="#ffaf00" textLength="84.0" xml:space="preserve">    44.00 </text>
+<text x="14.0" y="171.5" fill="#808080" textLength="42.0" xml:space="preserve">   6 </text>
+<text x="56.0" y="171.5" fill="#d0d0d0" textLength="84.0" xml:space="preserve">Museums   </text>
+<text x="140.0" y="171.5" fill="#87d7af" textLength="168.0" xml:space="preserve">     2.00     27.00 </text>
+<text x="308.0" y="171.5" fill="#ffaf00" textLength="84.0" xml:space="preserve">    54.00 </text>
+<text x="14.0" y="189.5" fill="#808080" textLength="42.0" xml:space="preserve">   7 </text>
+<text x="56.0" y="189.5" fill="#d0d0d0" textLength="84.0" xml:space="preserve">Meals     </text>
+<text x="140.0" y="189.5" fill="#87d7af" textLength="168.0" xml:space="preserve">     8.00     18.00 </text>
+<text x="308.0" y="189.5" fill="#ffaf00" textLength="84.0" xml:space="preserve">   144.00 </text>
+<text x="14.0" y="207.5" fill="#808080" textLength="42.0" xml:space="preserve">   8 </text>
+<text x="56.0" y="207.5" fill="#d0d0d0" textLength="252.0" xml:space="preserve">                    Sum       </text>
+<text x="308.0" y="207.5" fill="#ffaf00" textLength="84.0" xml:space="preserve">   872.20 </text>
+<text x="14.0" y="225.5" fill="#808080" textLength="42.0" xml:space="preserve">   9 </text>
+<text x="56.0" y="225.5" fill="#d0d0d0" textLength="252.0" xml:space="preserve">                    Per pers… </text>
+<text x="308.0" y="225.5" fill="#ffaf00" textLength="84.0" xml:space="preserve">   218.05 </text>
+<text x="14.0" y="243.5" fill="#808080" textLength="42.0" xml:space="preserve">  10 </text>
+<rect x="14.0" y="248" width="58.8" height="18" fill="#5fafff"/>
+<text x="14.0" y="261.5" fill="#000000" textLength="58.8" xml:space="preserve" font-weight="bold"> SHEET </text>
+<rect x="72.8" y="248" width="33.6" height="18" fill="#4e4e4e"/>
+<text x="72.8" y="261.5" fill="#ffffff" textLength="33.6" xml:space="preserve"> A3 </text>
+<rect x="106.4" y="248" width="8.4" height="18" fill="#303030"/>
+<rect x="114.8" y="248" width="42.0" height="18" fill="#303030"/>
+<text x="114.8" y="261.5" fill="#5fafff" textLength="42.0" xml:space="preserve">Enter</text>
+<rect x="156.8" y="248" width="58.8" height="18" fill="#303030"/>
+<text x="156.8" y="261.5" fill="#d0d0d0" textLength="58.8" xml:space="preserve"> edit  </text>
+<rect x="215.6" y="248" width="16.8" height="18" fill="#303030"/>
+<text x="215.6" y="261.5" fill="#5fafff" textLength="16.8" xml:space="preserve">^S</text>
+<rect x="232.4" y="248" width="58.8" height="18" fill="#303030"/>
+<text x="232.4" y="261.5" fill="#d0d0d0" textLength="58.8" xml:space="preserve"> save  </text>
+<rect x="291.2" y="248" width="16.8" height="18" fill="#303030"/>
+<text x="291.2" y="261.5" fill="#5fafff" textLength="16.8" xml:space="preserve">^F</text>
+<rect x="308.0" y="248" width="75.6" height="18" fill="#303030"/>
+<text x="308.0" y="261.5" fill="#d0d0d0" textLength="75.6" xml:space="preserve"> search  </text>
+<rect x="383.6" y="248" width="16.8" height="18" fill="#303030"/>
+<text x="383.6" y="261.5" fill="#5fafff" textLength="16.8" xml:space="preserve">^T</text>
+<rect x="400.4" y="248" width="50.4" height="18" fill="#303030"/>
+<text x="400.4" y="261.5" fill="#d0d0d0" textLength="50.4" xml:space="preserve"> sum  </text>
+<rect x="450.8" y="248" width="16.8" height="18" fill="#303030"/>
+<text x="450.8" y="261.5" fill="#5fafff" textLength="16.8" xml:space="preserve">^C</text>
+<rect x="467.6" y="248" width="58.8" height="18" fill="#303030"/>
+<text x="467.6" y="261.5" fill="#d0d0d0" textLength="58.8" xml:space="preserve"> copy  </text>
+<rect x="526.4" y="248" width="16.8" height="18" fill="#303030"/>
+<text x="526.4" y="261.5" fill="#5fafff" textLength="16.8" xml:space="preserve">^V</text>
+<rect x="543.2" y="248" width="67.2" height="18" fill="#303030"/>
+<text x="543.2" y="261.5" fill="#d0d0d0" textLength="67.2" xml:space="preserve"> paste  </text>
+<rect x="610.4" y="248" width="25.2" height="18" fill="#303030"/>
+<text x="610.4" y="261.5" fill="#5fafff" textLength="25.2" xml:space="preserve">Tab</text>
+<rect x="635.6" y="248" width="67.2" height="18" fill="#303030"/>
+<text x="635.6" y="261.5" fill="#d0d0d0" textLength="67.2" xml:space="preserve"> sheet  </text>
+<rect x="702.8" y="248" width="16.8" height="18" fill="#303030"/>
+<text x="702.8" y="261.5" fill="#5fafff" textLength="16.8" xml:space="preserve">^O</text>
+<rect x="719.6" y="248" width="142.8" height="18" fill="#303030"/>
+<text x="719.6" y="261.5" fill="#d0d0d0" textLength="142.8" xml:space="preserve"> open            </text>
+<rect x="862.4" y="248" width="75.6" height="18" fill="#4e4e4e"/>
+<text x="862.4" y="261.5" fill="#5fd7ff" textLength="75.6" xml:space="preserve"> F1 help </text>
+</svg>

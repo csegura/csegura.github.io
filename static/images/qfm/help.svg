@@ -1,0 +1,280 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 952 568" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14">
+<rect width="100%" height="100%" rx="8" fill="#1c1c1c"/>
+<rect x="14.0" y="14" width="210.0" height="18" fill="#303030"/>
+<text x="14.0" y="27.5" fill="#d0d0d0" textLength="210.0" xml:space="preserve"> /home/user/work/demos/de</text>
+<rect x="224.0" y="14" width="504.0" height="18" fill="#262626"/>
+<text x="224.0" y="27.5" fill="#5fafff" textLength="504.0" xml:space="preserve">╭ Keys ────────────────────────────────────────────────────╮</text>
+<rect x="728.0" y="14" width="210.0" height="18" fill="#303030"/>
+<text x="728.0" y="27.5" fill="#d0d0d0" textLength="210.0" xml:space="preserve">  sort: name | git: main </text>
+<text x="14.0" y="45.5" fill="#00cdcd" textLength="16.8" xml:space="preserve">&gt; </text>
+<text x="30.8" y="45.5" fill="#7f7f7f" textLength="25.2" xml:space="preserve">  7</text>
+<rect x="224.0" y="32" width="8.4" height="18" fill="#262626"/>
+<text x="224.0" y="45.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="232.4" y="32" width="8.4" height="18" fill="#262626"/>
+<rect x="240.8" y="32" width="33.6" height="18" fill="#262626"/>
+<text x="240.8" y="45.5" fill="#cdcd00" textLength="33.6" xml:space="preserve" font-weight="bold">Move</text>
+<rect x="274.4" y="32" width="445.2" height="18" fill="#262626"/>
+<rect x="719.6" y="32" width="8.4" height="18" fill="#262626"/>
+<text x="719.6" y="45.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="14.0" y="50" width="8.4" height="18" fill="#005f87"/>
+<text x="14.0" y="63.5" fill="#5fafff" textLength="8.4" xml:space="preserve" font-weight="bold">▌</text>
+<rect x="22.4" y="50" width="201.6" height="18" fill="#005f87"/>
+<text x="22.4" y="63.5" fill="#ffffff" textLength="201.6" xml:space="preserve" font-weight="bold">   docs/                </text>
+<rect x="224.0" y="50" width="8.4" height="18" fill="#262626"/>
+<text x="224.0" y="63.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="232.4" y="50" width="8.4" height="18" fill="#262626"/>
+<rect x="240.8" y="50" width="168.0" height="18" fill="#262626"/>
+<text x="240.8" y="63.5" fill="#5fafff" textLength="168.0" xml:space="preserve">Up Down PgUp PgDn   </text>
+<rect x="408.8" y="50" width="310.8" height="18" fill="#262626"/>
+<text x="408.8" y="63.5" fill="#d0d0d0" textLength="310.8" xml:space="preserve">move the cursor                      </text>
+<rect x="719.6" y="50" width="8.4" height="18" fill="#262626"/>
+<text x="719.6" y="63.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<text x="30.8" y="81.5" fill="#cdcd00" textLength="16.8" xml:space="preserve">M </text>
+<text x="47.6" y="81.5" fill="#0000ee" textLength="33.6" xml:space="preserve" font-weight="bold">src/</text>
+<rect x="224.0" y="68" width="8.4" height="18" fill="#262626"/>
+<text x="224.0" y="81.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="232.4" y="68" width="8.4" height="18" fill="#262626"/>
+<rect x="240.8" y="68" width="168.0" height="18" fill="#262626"/>
+<text x="240.8" y="81.5" fill="#5fafff" textLength="168.0" xml:space="preserve">Home End            </text>
+<rect x="408.8" y="68" width="310.8" height="18" fill="#262626"/>
+<text x="408.8" y="81.5" fill="#d0d0d0" textLength="310.8" xml:space="preserve">first or last row                    </text>
+<rect x="719.6" y="68" width="8.4" height="18" fill="#262626"/>
+<text x="719.6" y="81.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<text x="30.8" y="99.5" fill="#d0d0d0" textLength="193.2" xml:space="preserve">  budget.csv           </text>
+<rect x="224.0" y="86" width="8.4" height="18" fill="#262626"/>
+<text x="224.0" y="99.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="232.4" y="86" width="8.4" height="18" fill="#262626"/>
+<rect x="240.8" y="86" width="168.0" height="18" fill="#262626"/>
+<text x="240.8" y="99.5" fill="#5fafff" textLength="168.0" xml:space="preserve">Enter Right         </text>
+<rect x="408.8" y="86" width="310.8" height="18" fill="#262626"/>
+<text x="408.8" y="99.5" fill="#d0d0d0" textLength="310.8" xml:space="preserve">open the folder, or edit the file    </text>
+<rect x="719.6" y="86" width="8.4" height="18" fill="#262626"/>
+<text x="719.6" y="99.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<text x="47.6" y="117.5" fill="#cd00cd" textLength="84.0" xml:space="preserve">Cargo.toml</text>
+<rect x="224.0" y="104" width="8.4" height="18" fill="#262626"/>
+<text x="224.0" y="117.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="232.4" y="104" width="8.4" height="18" fill="#262626"/>
+<rect x="240.8" y="104" width="168.0" height="18" fill="#262626"/>
+<text x="240.8" y="117.5" fill="#5fafff" textLength="168.0" xml:space="preserve">Backspace Left      </text>
+<rect x="408.8" y="104" width="310.8" height="18" fill="#262626"/>
+<text x="408.8" y="117.5" fill="#d0d0d0" textLength="310.8" xml:space="preserve">parent folder                        </text>
+<rect x="719.6" y="104" width="8.4" height="18" fill="#262626"/>
+<text x="719.6" y="117.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<text x="47.6" y="135.5" fill="#00cd00" textLength="75.6" xml:space="preserve">deploy.sh</text>
+<rect x="224.0" y="122" width="8.4" height="18" fill="#262626"/>
+<text x="224.0" y="135.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="232.4" y="122" width="8.4" height="18" fill="#262626"/>
+<rect x="240.8" y="122" width="168.0" height="18" fill="#262626"/>
+<text x="240.8" y="135.5" fill="#5fafff" textLength="168.0" xml:space="preserve">Alt+z               </text>
+<rect x="408.8" y="122" width="310.8" height="18" fill="#262626"/>
+<text x="408.8" y="135.5" fill="#d0d0d0" textLength="310.8" xml:space="preserve">jump to a folder that zoxide knows   </text>
+<rect x="719.6" y="122" width="8.4" height="18" fill="#262626"/>
+<text x="719.6" y="135.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<text x="47.6" y="153.5" fill="#00cd00" textLength="75.6" xml:space="preserve">README.md</text>
+<rect x="224.0" y="140" width="8.4" height="18" fill="#262626"/>
+<text x="224.0" y="153.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="232.4" y="140" width="8.4" height="18" fill="#262626"/>
+<rect x="240.8" y="140" width="100.8" height="18" fill="#262626"/>
+<text x="240.8" y="153.5" fill="#cdcd00" textLength="100.8" xml:space="preserve" font-weight="bold">Change files</text>
+<rect x="341.6" y="140" width="378.0" height="18" fill="#262626"/>
+<rect x="719.6" y="140" width="8.4" height="18" fill="#262626"/>
+<text x="719.6" y="153.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<text x="47.6" y="171.5" fill="#cdcd00" textLength="109.2" xml:space="preserve">trip-notes.md</text>
+<rect x="224.0" y="158" width="8.4" height="18" fill="#262626"/>
+<text x="224.0" y="171.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="232.4" y="158" width="8.4" height="18" fill="#262626"/>
+<rect x="240.8" y="158" width="168.0" height="18" fill="#262626"/>
+<text x="240.8" y="171.5" fill="#5fafff" textLength="168.0" xml:space="preserve">Ctrl+N              </text>
+<rect x="408.8" y="158" width="310.8" height="18" fill="#262626"/>
+<text x="408.8" y="171.5" fill="#d0d0d0" textLength="310.8" xml:space="preserve">new file (end with / for a folder)   </text>
+<rect x="719.6" y="158" width="8.4" height="18" fill="#262626"/>
+<text x="719.6" y="171.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="224.0" y="176" width="8.4" height="18" fill="#262626"/>
+<text x="224.0" y="189.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="232.4" y="176" width="8.4" height="18" fill="#262626"/>
+<rect x="240.8" y="176" width="168.0" height="18" fill="#262626"/>
+<text x="240.8" y="189.5" fill="#5fafff" textLength="168.0" xml:space="preserve">F2 Alt+r            </text>
+<rect x="408.8" y="176" width="310.8" height="18" fill="#262626"/>
+<text x="408.8" y="189.5" fill="#d0d0d0" textLength="310.8" xml:space="preserve">rename                               </text>
+<rect x="719.6" y="176" width="8.4" height="18" fill="#262626"/>
+<text x="719.6" y="189.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="224.0" y="194" width="8.4" height="18" fill="#262626"/>
+<text x="224.0" y="207.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="232.4" y="194" width="8.4" height="18" fill="#262626"/>
+<rect x="240.8" y="194" width="168.0" height="18" fill="#262626"/>
+<text x="240.8" y="207.5" fill="#5fafff" textLength="168.0" xml:space="preserve">Alt+w Alt+x         </text>
+<rect x="408.8" y="194" width="310.8" height="18" fill="#262626"/>
+<text x="408.8" y="207.5" fill="#d0d0d0" textLength="310.8" xml:space="preserve">take to copy, or to move             </text>
+<rect x="719.6" y="194" width="8.4" height="18" fill="#262626"/>
+<text x="719.6" y="207.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="224.0" y="212" width="8.4" height="18" fill="#262626"/>
+<text x="224.0" y="225.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="232.4" y="212" width="8.4" height="18" fill="#262626"/>
+<rect x="240.8" y="212" width="168.0" height="18" fill="#262626"/>
+<text x="240.8" y="225.5" fill="#5fafff" textLength="168.0" xml:space="preserve">Alt+v               </text>
+<rect x="408.8" y="212" width="310.8" height="18" fill="#262626"/>
+<text x="408.8" y="225.5" fill="#d0d0d0" textLength="310.8" xml:space="preserve">put the taken items in this folder   </text>
+<rect x="719.6" y="212" width="8.4" height="18" fill="#262626"/>
+<text x="719.6" y="225.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="224.0" y="230" width="8.4" height="18" fill="#262626"/>
+<text x="224.0" y="243.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="232.4" y="230" width="8.4" height="18" fill="#262626"/>
+<rect x="240.8" y="230" width="168.0" height="18" fill="#262626"/>
+<text x="240.8" y="243.5" fill="#5fafff" textLength="168.0" xml:space="preserve">Del                 </text>
+<rect x="408.8" y="230" width="310.8" height="18" fill="#262626"/>
+<text x="408.8" y="243.5" fill="#d0d0d0" textLength="310.8" xml:space="preserve">move to the trash (asks first)       </text>
+<rect x="719.6" y="230" width="8.4" height="18" fill="#262626"/>
+<text x="719.6" y="243.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="224.0" y="248" width="8.4" height="18" fill="#262626"/>
+<text x="224.0" y="261.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="232.4" y="248" width="8.4" height="18" fill="#262626"/>
+<rect x="240.8" y="248" width="168.0" height="18" fill="#262626"/>
+<text x="240.8" y="261.5" fill="#5fafff" textLength="168.0" xml:space="preserve">Alt+m               </text>
+<rect x="408.8" y="248" width="310.8" height="18" fill="#262626"/>
+<text x="408.8" y="261.5" fill="#d0d0d0" textLength="310.8" xml:space="preserve">fix permissions (asks first)         </text>
+<rect x="719.6" y="248" width="8.4" height="18" fill="#262626"/>
+<text x="719.6" y="261.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="224.0" y="266" width="8.4" height="18" fill="#262626"/>
+<text x="224.0" y="279.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="232.4" y="266" width="8.4" height="18" fill="#262626"/>
+<rect x="240.8" y="266" width="42.0" height="18" fill="#262626"/>
+<text x="240.8" y="279.5" fill="#cdcd00" textLength="42.0" xml:space="preserve" font-weight="bold">Leave</text>
+<rect x="282.8" y="266" width="436.8" height="18" fill="#262626"/>
+<rect x="719.6" y="266" width="8.4" height="18" fill="#262626"/>
+<text x="719.6" y="279.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="224.0" y="284" width="8.4" height="18" fill="#262626"/>
+<text x="224.0" y="297.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="232.4" y="284" width="8.4" height="18" fill="#262626"/>
+<rect x="240.8" y="284" width="168.0" height="18" fill="#262626"/>
+<text x="240.8" y="297.5" fill="#5fafff" textLength="168.0" xml:space="preserve">Esc                 </text>
+<rect x="408.8" y="284" width="310.8" height="18" fill="#262626"/>
+<text x="408.8" y="297.5" fill="#d0d0d0" textLength="310.8" xml:space="preserve">cancel, close or clear; then quit    </text>
+<rect x="719.6" y="284" width="8.4" height="18" fill="#262626"/>
+<text x="719.6" y="297.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="224.0" y="302" width="8.4" height="18" fill="#262626"/>
+<text x="224.0" y="315.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="232.4" y="302" width="8.4" height="18" fill="#262626"/>
+<rect x="240.8" y="302" width="168.0" height="18" fill="#262626"/>
+<text x="240.8" y="315.5" fill="#5fafff" textLength="168.0" xml:space="preserve">Ctrl+X              </text>
+<rect x="408.8" y="302" width="310.8" height="18" fill="#262626"/>
+<text x="408.8" y="315.5" fill="#d0d0d0" textLength="310.8" xml:space="preserve">quit and cd to the current folder    </text>
+<rect x="719.6" y="302" width="8.4" height="18" fill="#262626"/>
+<text x="719.6" y="315.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="224.0" y="320" width="8.4" height="18" fill="#262626"/>
+<text x="224.0" y="333.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="232.4" y="320" width="8.4" height="18" fill="#262626"/>
+<rect x="240.8" y="320" width="168.0" height="18" fill="#262626"/>
+<text x="240.8" y="333.5" fill="#5fafff" textLength="168.0" xml:space="preserve">Ctrl+Q Ctrl+C       </text>
+<rect x="408.8" y="320" width="310.8" height="18" fill="#262626"/>
+<text x="408.8" y="333.5" fill="#d0d0d0" textLength="310.8" xml:space="preserve">quit                                 </text>
+<rect x="719.6" y="320" width="8.4" height="18" fill="#262626"/>
+<text x="719.6" y="333.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="224.0" y="338" width="8.4" height="18" fill="#262626"/>
+<text x="224.0" y="351.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="232.4" y="338" width="8.4" height="18" fill="#262626"/>
+<rect x="240.8" y="338" width="117.6" height="18" fill="#262626"/>
+<text x="240.8" y="351.5" fill="#cdcd00" textLength="117.6" xml:space="preserve" font-weight="bold">Select and use</text>
+<rect x="358.4" y="338" width="361.2" height="18" fill="#262626"/>
+<rect x="719.6" y="338" width="8.4" height="18" fill="#262626"/>
+<text x="719.6" y="351.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="224.0" y="356" width="8.4" height="18" fill="#262626"/>
+<text x="224.0" y="369.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="232.4" y="356" width="8.4" height="18" fill="#262626"/>
+<rect x="240.8" y="356" width="168.0" height="18" fill="#262626"/>
+<text x="240.8" y="369.5" fill="#5fafff" textLength="168.0" xml:space="preserve">Tab Ins             </text>
+<rect x="408.8" y="356" width="310.8" height="18" fill="#262626"/>
+<text x="408.8" y="369.5" fill="#d0d0d0" textLength="310.8" xml:space="preserve">mark or unmark, for all actions      </text>
+<rect x="719.6" y="356" width="8.4" height="18" fill="#262626"/>
+<text x="719.6" y="369.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="224.0" y="374" width="8.4" height="18" fill="#262626"/>
+<text x="224.0" y="387.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="232.4" y="374" width="8.4" height="18" fill="#262626"/>
+<rect x="240.8" y="374" width="168.0" height="18" fill="#262626"/>
+<text x="240.8" y="387.5" fill="#5fafff" textLength="168.0" xml:space="preserve">Ctrl+A              </text>
+<rect x="408.8" y="374" width="310.8" height="18" fill="#262626"/>
+<text x="408.8" y="387.5" fill="#d0d0d0" textLength="310.8" xml:space="preserve">mark or unmark all rows shown        </text>
+<rect x="719.6" y="374" width="8.4" height="18" fill="#262626"/>
+<text x="719.6" y="387.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="224.0" y="392" width="8.4" height="18" fill="#262626"/>
+<text x="224.0" y="405.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="232.4" y="392" width="8.4" height="18" fill="#262626"/>
+<rect x="240.8" y="392" width="168.0" height="18" fill="#262626"/>
+<text x="240.8" y="405.5" fill="#5fafff" textLength="168.0" xml:space="preserve">Ctrl+E              </text>
+<rect x="408.8" y="392" width="310.8" height="18" fill="#262626"/>
+<text x="408.8" y="405.5" fill="#d0d0d0" textLength="310.8" xml:space="preserve">edit in $EDITOR                      </text>
+<rect x="719.6" y="392" width="8.4" height="18" fill="#262626"/>
+<text x="719.6" y="405.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="224.0" y="410" width="8.4" height="18" fill="#262626"/>
+<text x="224.0" y="423.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="232.4" y="410" width="8.4" height="18" fill="#262626"/>
+<rect x="240.8" y="410" width="168.0" height="18" fill="#262626"/>
+<text x="240.8" y="423.5" fill="#5fafff" textLength="168.0" xml:space="preserve">Ctrl+O              </text>
+<rect x="408.8" y="410" width="310.8" height="18" fill="#262626"/>
+<text x="408.8" y="423.5" fill="#d0d0d0" textLength="310.8" xml:space="preserve">open with the default application    </text>
+<rect x="719.6" y="410" width="8.4" height="18" fill="#262626"/>
+<text x="719.6" y="423.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="224.0" y="428" width="8.4" height="18" fill="#262626"/>
+<text x="224.0" y="441.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="232.4" y="428" width="8.4" height="18" fill="#262626"/>
+<rect x="240.8" y="428" width="168.0" height="18" fill="#262626"/>
+<text x="240.8" y="441.5" fill="#5fafff" textLength="168.0" xml:space="preserve">Alt+c               </text>
+<rect x="408.8" y="428" width="310.8" height="18" fill="#262626"/>
+<text x="408.8" y="441.5" fill="#d0d0d0" textLength="310.8" xml:space="preserve">open the current folder in VS Code   </text>
+<rect x="719.6" y="428" width="8.4" height="18" fill="#262626"/>
+<text x="719.6" y="441.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="224.0" y="446" width="8.4" height="18" fill="#262626"/>
+<text x="224.0" y="459.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="232.4" y="446" width="8.4" height="18" fill="#262626"/>
+<rect x="240.8" y="446" width="168.0" height="18" fill="#262626"/>
+<text x="240.8" y="459.5" fill="#5fafff" textLength="168.0" xml:space="preserve">Ctrl+Y Alt+y        </text>
+<rect x="408.8" y="446" width="310.8" height="18" fill="#262626"/>
+<text x="408.8" y="459.5" fill="#d0d0d0" textLength="310.8" xml:space="preserve">copy the path, or the Windows path   </text>
+<rect x="719.6" y="446" width="8.4" height="18" fill="#262626"/>
+<text x="719.6" y="459.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="224.0" y="464" width="8.4" height="18" fill="#262626"/>
+<text x="224.0" y="477.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="232.4" y="464" width="8.4" height="18" fill="#262626"/>
+<rect x="240.8" y="464" width="168.0" height="18" fill="#262626"/>
+<text x="240.8" y="477.5" fill="#5fafff" textLength="168.0" xml:space="preserve">Alt+i               </text>
+<rect x="408.8" y="464" width="310.8" height="18" fill="#262626"/>
+<text x="408.8" y="477.5" fill="#d0d0d0" textLength="310.8" xml:space="preserve">file information (stat)              </text>
+<rect x="719.6" y="464" width="8.4" height="18" fill="#262626"/>
+<text x="719.6" y="477.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="224.0" y="482" width="8.4" height="18" fill="#262626"/>
+<text x="224.0" y="495.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="232.4" y="482" width="8.4" height="18" fill="#262626"/>
+<rect x="240.8" y="482" width="168.0" height="18" fill="#262626"/>
+<text x="240.8" y="495.5" fill="#5fafff" textLength="168.0" xml:space="preserve">Alt+s               </text>
+<rect x="408.8" y="482" width="310.8" height="18" fill="#262626"/>
+<text x="408.8" y="495.5" fill="#d0d0d0" textLength="310.8" xml:space="preserve">size of the folder and its content   </text>
+<rect x="719.6" y="482" width="8.4" height="18" fill="#262626"/>
+<text x="719.6" y="495.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="224.0" y="500" width="8.4" height="18" fill="#262626"/>
+<text x="224.0" y="513.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="232.4" y="500" width="8.4" height="18" fill="#262626"/>
+<rect x="240.8" y="500" width="33.6" height="18" fill="#262626"/>
+<text x="240.8" y="513.5" fill="#cdcd00" textLength="33.6" xml:space="preserve" font-weight="bold">Find</text>
+<rect x="274.4" y="500" width="445.2" height="18" fill="#262626"/>
+<rect x="719.6" y="500" width="8.4" height="18" fill="#262626"/>
+<text x="719.6" y="513.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="224.0" y="518" width="8.4" height="18" fill="#262626"/>
+<text x="224.0" y="531.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="232.4" y="518" width="8.4" height="18" fill="#262626"/>
+<rect x="240.8" y="518" width="168.0" height="18" fill="#262626"/>
+<text x="240.8" y="531.5" fill="#5fafff" textLength="168.0" xml:space="preserve">letters             </text>
+<rect x="408.8" y="518" width="310.8" height="18" fill="#262626"/>
+<text x="408.8" y="531.5" fill="#d0d0d0" textLength="310.8" xml:space="preserve">filter the list                      </text>
+<rect x="719.6" y="518" width="8.4" height="18" fill="#262626"/>
+<text x="719.6" y="531.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="14.0" y="536" width="67.2" height="18" fill="#5fafff"/>
+<text x="14.0" y="549.5" fill="#000000" textLength="67.2" xml:space="preserve" font-weight="bold"> BROWSE </text>
+<rect x="81.2" y="536" width="42.0" height="18" fill="#4e4e4e"/>
+<text x="81.2" y="549.5" fill="#ffffff" textLength="42.0" xml:space="preserve"> 1/7 </text>
+<rect x="123.2" y="536" width="100.8" height="18" fill="#303030"/>
+<text x="123.2" y="549.5" fill="#e5e5e5" textLength="100.8" xml:space="preserve">  drwxr-xr-x</text>
+<rect x="224.0" y="536" width="504.0" height="18" fill="#262626"/>
+<text x="224.0" y="549.5" fill="#5fafff" textLength="504.0" xml:space="preserve">╰──────────────────── Up/Down scroll, any other key closes ╯</text>
+<rect x="728.0" y="536" width="58.8" height="18" fill="#303030"/>
+<rect x="786.8" y="536" width="151.2" height="18" fill="#4e4e4e"/>
+<text x="786.8" y="549.5" fill="#00cdcd" textLength="151.2" xml:space="preserve"> Tab mark  ? help </text>
+</svg>

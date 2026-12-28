@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 952 424" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14">
+<rect width="100%" height="100%" rx="8" fill="#1c1c1c"/>
+<rect x="14.0" y="14" width="924.0" height="18" fill="#303030"/>
+<text x="14.0" y="27.5" fill="#d0d0d0" textLength="924.0" xml:space="preserve"> /home/user/work/demos/demo                                                            sort: name | git: main </text>
+<text x="14.0" y="45.5" fill="#00cdcd" textLength="16.8" xml:space="preserve">&gt; </text>
+<text x="30.8" y="45.5" fill="#d0d0d0" textLength="50.4" xml:space="preserve">deploy</text>
+<text x="81.2" y="45.5" fill="#7f7f7f" textLength="25.2" xml:space="preserve">  1</text>
+<rect x="14.0" y="50" width="8.4" height="18" fill="#005f87"/>
+<text x="14.0" y="63.5" fill="#5fafff" textLength="8.4" xml:space="preserve" font-weight="bold">▌</text>
+<rect x="22.4" y="50" width="25.2" height="18" fill="#005f87"/>
+<rect x="47.6" y="50" width="50.4" height="18" fill="#005f87"/>
+<text x="47.6" y="63.5" fill="#ffffff" textLength="50.4" xml:space="preserve" font-weight="bold" text-decoration="underline">deploy</text>
+<rect x="98.0" y="50" width="428.4" height="18" fill="#005f87"/>
+<text x="98.0" y="63.5" fill="#ffffff" textLength="428.4" xml:space="preserve" font-weight="bold">.sh                           22 B 2026-12-28 20:10</text>
+<text x="526.4" y="63.5" fill="#7f7f7f" textLength="8.4" xml:space="preserve">│</text>
+<text x="534.8" y="63.5" fill="#444444" textLength="33.6" xml:space="preserve">   1</text>
+<text x="576.8" y="63.5" fill="#608b4e" textLength="75.6" xml:space="preserve">#!/bin/sh</text>
+<text x="526.4" y="81.5" fill="#7f7f7f" textLength="8.4" xml:space="preserve">│</text>
+<text x="534.8" y="81.5" fill="#444444" textLength="33.6" xml:space="preserve">   2</text>
+<text x="576.8" y="81.5" fill="#dcdcdc" textLength="92.4" xml:space="preserve">echo deploy</text>
+<text x="526.4" y="99.5" fill="#7f7f7f" textLength="8.4" xml:space="preserve">│</text>
+<text x="526.4" y="117.5" fill="#7f7f7f" textLength="8.4" xml:space="preserve">│</text>
+<rect x="182.0" y="122" width="588.0" height="18" fill="#262626"/>
+<text x="182.0" y="135.5" fill="#ffd700" textLength="588.0" xml:space="preserve">╭ Fix permissions ───────────────────────────────────────────────────╮</text>
+<rect x="182.0" y="140" width="8.4" height="18" fill="#262626"/>
+<text x="182.0" y="153.5" fill="#ffd700" textLength="8.4" xml:space="preserve">│</text>
+<rect x="190.4" y="140" width="8.4" height="18" fill="#262626"/>
+<rect x="198.8" y="140" width="428.4" height="18" fill="#262626"/>
+<text x="198.8" y="153.5" fill="#ffd700" textLength="428.4" xml:space="preserve" font-weight="bold">Change the permissions of 1 items?  y = yes, n = no</text>
+<rect x="627.2" y="140" width="134.4" height="18" fill="#262626"/>
+<rect x="761.6" y="140" width="8.4" height="18" fill="#262626"/>
+<text x="761.6" y="153.5" fill="#ffd700" textLength="8.4" xml:space="preserve">│</text>
+<rect x="182.0" y="158" width="8.4" height="18" fill="#262626"/>
+<text x="182.0" y="171.5" fill="#ffd700" textLength="8.4" xml:space="preserve">│</text>
+<rect x="190.4" y="158" width="571.2" height="18" fill="#262626"/>
+<text x="190.4" y="171.5" fill="#d0d0d0" textLength="571.2" xml:space="preserve"> Folders and programs: at most 755. Files: at most 644. Nothing is  </text>
+<rect x="761.6" y="158" width="8.4" height="18" fill="#262626"/>
+<text x="761.6" y="171.5" fill="#ffd700" textLength="8.4" xml:space="preserve">│</text>
+<rect x="182.0" y="176" width="8.4" height="18" fill="#262626"/>
+<text x="182.0" y="189.5" fill="#ffd700" textLength="8.4" xml:space="preserve">│</text>
+<rect x="190.4" y="176" width="571.2" height="18" fill="#262626"/>
+<text x="190.4" y="189.5" fill="#d0d0d0" textLength="571.2" xml:space="preserve"> added.                                                             </text>
+<rect x="761.6" y="176" width="8.4" height="18" fill="#262626"/>
+<text x="761.6" y="189.5" fill="#ffd700" textLength="8.4" xml:space="preserve">│</text>
+<rect x="182.0" y="194" width="8.4" height="18" fill="#262626"/>
+<text x="182.0" y="207.5" fill="#ffd700" textLength="8.4" xml:space="preserve">│</text>
+<rect x="190.4" y="194" width="571.2" height="18" fill="#262626"/>
+<rect x="761.6" y="194" width="8.4" height="18" fill="#262626"/>
+<text x="761.6" y="207.5" fill="#ffd700" textLength="8.4" xml:space="preserve">│</text>
+<rect x="182.0" y="212" width="8.4" height="18" fill="#262626"/>
+<text x="182.0" y="225.5" fill="#ffd700" textLength="8.4" xml:space="preserve">│</text>
+<rect x="190.4" y="212" width="571.2" height="18" fill="#262626"/>
+<text x="190.4" y="225.5" fill="#d0d0d0" textLength="571.2" xml:space="preserve"> In, with everything inside:                                        </text>
+<rect x="761.6" y="212" width="8.4" height="18" fill="#262626"/>
+<text x="761.6" y="225.5" fill="#ffd700" textLength="8.4" xml:space="preserve">│</text>
+<rect x="182.0" y="230" width="8.4" height="18" fill="#262626"/>
+<text x="182.0" y="243.5" fill="#ffd700" textLength="8.4" xml:space="preserve">│</text>
+<rect x="190.4" y="230" width="571.2" height="18" fill="#262626"/>
+<text x="190.4" y="243.5" fill="#d0d0d0" textLength="571.2" xml:space="preserve">   /home/user/work/demos/demo/deploy.sh                             </text>
+<rect x="761.6" y="230" width="8.4" height="18" fill="#262626"/>
+<text x="761.6" y="243.5" fill="#ffd700" textLength="8.4" xml:space="preserve">│</text>
+<rect x="182.0" y="248" width="8.4" height="18" fill="#262626"/>
+<text x="182.0" y="261.5" fill="#ffd700" textLength="8.4" xml:space="preserve">│</text>
+<rect x="190.4" y="248" width="571.2" height="18" fill="#262626"/>
+<rect x="761.6" y="248" width="8.4" height="18" fill="#262626"/>
+<text x="761.6" y="261.5" fill="#ffd700" textLength="8.4" xml:space="preserve">│</text>
+<rect x="182.0" y="266" width="8.4" height="18" fill="#262626"/>
+<text x="182.0" y="279.5" fill="#ffd700" textLength="8.4" xml:space="preserve">│</text>
+<rect x="190.4" y="266" width="8.4" height="18" fill="#262626"/>
+<rect x="198.8" y="266" width="193.2" height="18" fill="#262626"/>
+<text x="198.8" y="279.5" fill="#808080" textLength="193.2" xml:space="preserve">  777 -&gt; 755  deploy.sh</text>
+<rect x="392.0" y="266" width="369.6" height="18" fill="#262626"/>
+<rect x="761.6" y="266" width="8.4" height="18" fill="#262626"/>
+<text x="761.6" y="279.5" fill="#ffd700" textLength="8.4" xml:space="preserve">│</text>
+<rect x="182.0" y="284" width="588.0" height="18" fill="#262626"/>
+<text x="182.0" y="297.5" fill="#ffd700" textLength="588.0" xml:space="preserve">╰────────────────────────────────────────────────────────────────────╯</text>
+<text x="526.4" y="315.5" fill="#7f7f7f" textLength="8.4" xml:space="preserve">│</text>
+<text x="526.4" y="333.5" fill="#7f7f7f" textLength="8.4" xml:space="preserve">│</text>
+<text x="526.4" y="351.5" fill="#7f7f7f" textLength="8.4" xml:space="preserve">│</text>
+<text x="526.4" y="369.5" fill="#7f7f7f" textLength="8.4" xml:space="preserve">│</text>
+<text x="526.4" y="387.5" fill="#7f7f7f" textLength="8.4" xml:space="preserve">│</text>
+<rect x="14.0" y="392" width="67.2" height="18" fill="#5fafff"/>
+<text x="14.0" y="405.5" fill="#000000" textLength="67.2" xml:space="preserve" font-weight="bold"> BROWSE </text>
+<rect x="81.2" y="392" width="42.0" height="18" fill="#4e4e4e"/>
+<text x="81.2" y="405.5" fill="#ffffff" textLength="42.0" xml:space="preserve"> 1/1 </text>
+<rect x="123.2" y="392" width="394.8" height="18" fill="#303030"/>
+<text x="123.2" y="405.5" fill="#e5e5e5" textLength="394.8" xml:space="preserve">  -rwxrwxrwx  22 B  2026-12-28 20:10  deploy.sh</text>
+<rect x="518.0" y="392" width="235.2" height="18" fill="#303030"/>
+<rect x="753.2" y="392" width="184.8" height="18" fill="#4e4e4e"/>
+<text x="753.2" y="405.5" fill="#00cdcd" textLength="184.8" xml:space="preserve"> Tab mark  Alt+k help </text>
+</svg>

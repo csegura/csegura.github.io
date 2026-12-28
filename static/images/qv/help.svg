@@ -1,0 +1,317 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 952 568" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14">
+<rect width="100%" height="100%" rx="8" fill="#1c1c1c"/>
+<rect x="14.0" y="14" width="33.6" height="18" fill="#5fafff"/>
+<text x="14.0" y="27.5" fill="#000000" textLength="33.6" xml:space="preserve" font-weight="bold"> qv </text>
+<rect x="47.6" y="14" width="890.4" height="18" fill="#303030"/>
+<text x="47.6" y="27.5" fill="#d0d0d0" textLength="890.4" xml:space="preserve"> budget.csv                                                                                               </text>
+<rect x="14.0" y="32" width="924.0" height="18" fill="#4e4e4e"/>
+<text x="14.0" y="45.5" fill="#ffffff" textLength="924.0" xml:space="preserve"> A1  Item                                                                                                     </text>
+<rect x="56.0" y="50" width="84.0" height="18" fill="#005f87"/>
+<text x="56.0" y="63.5" fill="#ffffff" textLength="84.0" xml:space="preserve">    A     </text>
+<text x="140.0" y="63.5" fill="#5fafff" textLength="798.0" xml:space="preserve">    B         C         D         E         F         G         H         I         J         K</text>
+<rect x="14.0" y="68" width="8.4" height="18" fill="#005f87"/>
+<rect x="22.4" y="68" width="907.2" height="18" fill="#262626"/>
+<text x="22.4" y="81.5" fill="#5fafff" textLength="907.2" xml:space="preserve">╭ Spreadsheet keys ────────────────────────────────────────────────────────────────────────────────────────╮</text>
+<rect x="22.4" y="86" width="8.4" height="18" fill="#262626"/>
+<text x="22.4" y="99.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="30.8" y="86" width="8.4" height="18" fill="#262626"/>
+<rect x="39.2" y="86" width="33.6" height="18" fill="#262626"/>
+<text x="39.2" y="99.5" fill="#ffd75f" textLength="33.6" xml:space="preserve">Move</text>
+<rect x="72.8" y="86" width="403.2" height="18" fill="#262626"/>
+<rect x="476.0" y="86" width="151.2" height="18" fill="#262626"/>
+<text x="476.0" y="99.5" fill="#ffd75f" textLength="151.2" xml:space="preserve">Columns and search</text>
+<rect x="627.2" y="86" width="294.0" height="18" fill="#262626"/>
+<rect x="921.2" y="86" width="8.4" height="18" fill="#262626"/>
+<text x="921.2" y="99.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="22.4" y="104" width="8.4" height="18" fill="#262626"/>
+<text x="22.4" y="117.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="30.8" y="104" width="16.8" height="18" fill="#262626"/>
+<rect x="47.6" y="104" width="50.4" height="18" fill="#262626"/>
+<text x="47.6" y="117.5" fill="#5fafff" textLength="50.4" xml:space="preserve">Arrows</text>
+<rect x="98.0" y="104" width="386.4" height="18" fill="#262626"/>
+<text x="98.0" y="117.5" fill="#d0d0d0" textLength="386.4" xml:space="preserve">              move (Shift: select)            </text>
+<rect x="484.4" y="104" width="126.0" height="18" fill="#262626"/>
+<text x="484.4" y="117.5" fill="#5fafff" textLength="126.0" xml:space="preserve">Ctrl+Left Right</text>
+<rect x="610.4" y="104" width="310.8" height="18" fill="#262626"/>
+<text x="610.4" y="117.5" fill="#d0d0d0" textLength="310.8" xml:space="preserve">     column width                    </text>
+<rect x="921.2" y="104" width="8.4" height="18" fill="#262626"/>
+<text x="921.2" y="117.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="22.4" y="122" width="8.4" height="18" fill="#262626"/>
+<text x="22.4" y="135.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="30.8" y="122" width="16.8" height="18" fill="#262626"/>
+<rect x="47.6" y="122" width="75.6" height="18" fill="#262626"/>
+<text x="47.6" y="135.5" fill="#5fafff" textLength="75.6" xml:space="preserve">PgUp PgDn</text>
+<rect x="123.2" y="122" width="361.2" height="18" fill="#262626"/>
+<text x="123.2" y="135.5" fill="#d0d0d0" textLength="361.2" xml:space="preserve">           one page                        </text>
+<rect x="484.4" y="122" width="109.2" height="18" fill="#262626"/>
+<text x="484.4" y="135.5" fill="#5fafff" textLength="109.2" xml:space="preserve">Ctrl+A  Alt+F</text>
+<rect x="593.6" y="122" width="327.6" height="18" fill="#262626"/>
+<text x="593.6" y="135.5" fill="#d0d0d0" textLength="327.6" xml:space="preserve">       fit this column, fit all        </text>
+<rect x="921.2" y="122" width="8.4" height="18" fill="#262626"/>
+<text x="921.2" y="135.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="22.4" y="140" width="8.4" height="18" fill="#262626"/>
+<text x="22.4" y="153.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="30.8" y="140" width="16.8" height="18" fill="#262626"/>
+<rect x="47.6" y="140" width="67.2" height="18" fill="#262626"/>
+<text x="47.6" y="153.5" fill="#5fafff" textLength="67.2" xml:space="preserve">Home End</text>
+<rect x="114.8" y="140" width="369.6" height="18" fill="#262626"/>
+<text x="114.8" y="153.5" fill="#d0d0d0" textLength="369.6" xml:space="preserve">            first or last used column       </text>
+<rect x="484.4" y="140" width="75.6" height="18" fill="#262626"/>
+<text x="484.4" y="153.5" fill="#5fafff" textLength="75.6" xml:space="preserve">Ctrl+F  /</text>
+<rect x="560.0" y="140" width="361.2" height="18" fill="#262626"/>
+<text x="560.0" y="153.5" fill="#d0d0d0" textLength="361.2" xml:space="preserve">           search                          </text>
+<rect x="921.2" y="140" width="8.4" height="18" fill="#262626"/>
+<text x="921.2" y="153.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="22.4" y="158" width="8.4" height="18" fill="#262626"/>
+<text x="22.4" y="171.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="30.8" y="158" width="16.8" height="18" fill="#262626"/>
+<rect x="47.6" y="158" width="117.6" height="18" fill="#262626"/>
+<text x="47.6" y="171.5" fill="#5fafff" textLength="117.6" xml:space="preserve">Ctrl+PgUp PgDn</text>
+<rect x="165.2" y="158" width="319.2" height="18" fill="#262626"/>
+<text x="165.2" y="171.5" fill="#d0d0d0" textLength="319.2" xml:space="preserve">      first or last used row          </text>
+<rect x="484.4" y="158" width="117.6" height="18" fill="#262626"/>
+<text x="484.4" y="171.5" fill="#5fafff" textLength="117.6" xml:space="preserve">Ctrl+G  Ctrl+N</text>
+<rect x="602.0" y="158" width="319.2" height="18" fill="#262626"/>
+<text x="602.0" y="171.5" fill="#d0d0d0" textLength="319.2" xml:space="preserve">      next match                      </text>
+<rect x="921.2" y="158" width="8.4" height="18" fill="#262626"/>
+<text x="921.2" y="171.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="22.4" y="176" width="8.4" height="18" fill="#262626"/>
+<text x="22.4" y="189.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="30.8" y="176" width="16.8" height="18" fill="#262626"/>
+<rect x="47.6" y="176" width="109.2" height="18" fill="#262626"/>
+<text x="47.6" y="189.5" fill="#5fafff" textLength="109.2" xml:space="preserve">Tab Shift+Tab</text>
+<rect x="156.8" y="176" width="327.6" height="18" fill="#262626"/>
+<text x="156.8" y="189.5" fill="#d0d0d0" textLength="327.6" xml:space="preserve">       next or previous sheet          </text>
+<rect x="484.4" y="176" width="50.4" height="18" fill="#262626"/>
+<text x="484.4" y="189.5" fill="#5fafff" textLength="50.4" xml:space="preserve">Ctrl+R</text>
+<rect x="534.8" y="176" width="386.4" height="18" fill="#262626"/>
+<text x="534.8" y="189.5" fill="#d0d0d0" textLength="386.4" xml:space="preserve">              previous match                  </text>
+<rect x="921.2" y="176" width="8.4" height="18" fill="#262626"/>
+<text x="921.2" y="189.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="22.4" y="194" width="8.4" height="18" fill="#262626"/>
+<text x="22.4" y="207.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="30.8" y="194" width="8.4" height="18" fill="#262626"/>
+<rect x="39.2" y="194" width="176.4" height="18" fill="#262626"/>
+<text x="39.2" y="207.5" fill="#ffd75f" textLength="176.4" xml:space="preserve">Select with the mouse</text>
+<rect x="215.6" y="194" width="260.4" height="18" fill="#262626"/>
+<rect x="476.0" y="194" width="33.6" height="18" fill="#262626"/>
+<text x="476.0" y="207.5" fill="#ffd75f" textLength="33.6" xml:space="preserve">File</text>
+<rect x="509.6" y="194" width="411.6" height="18" fill="#262626"/>
+<rect x="921.2" y="194" width="8.4" height="18" fill="#262626"/>
+<text x="921.2" y="207.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="22.4" y="212" width="8.4" height="18" fill="#262626"/>
+<text x="22.4" y="225.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="30.8" y="212" width="16.8" height="18" fill="#262626"/>
+<rect x="47.6" y="212" width="84.0" height="18" fill="#262626"/>
+<text x="47.6" y="225.5" fill="#5fafff" textLength="84.0" xml:space="preserve">click drag</text>
+<rect x="131.6" y="212" width="352.8" height="18" fill="#262626"/>
+<text x="131.6" y="225.5" fill="#d0d0d0" textLength="352.8" xml:space="preserve">          select cells                    </text>
+<rect x="484.4" y="212" width="117.6" height="18" fill="#262626"/>
+<text x="484.4" y="225.5" fill="#5fafff" textLength="117.6" xml:space="preserve">Ctrl+S  Ctrl+W</text>
+<rect x="602.0" y="212" width="319.2" height="18" fill="#262626"/>
+<text x="602.0" y="225.5" fill="#d0d0d0" textLength="319.2" xml:space="preserve">      save                            </text>
+<rect x="921.2" y="212" width="8.4" height="18" fill="#262626"/>
+<text x="921.2" y="225.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="22.4" y="230" width="8.4" height="18" fill="#262626"/>
+<text x="22.4" y="243.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="30.8" y="230" width="16.8" height="18" fill="#262626"/>
+<rect x="47.6" y="230" width="92.4" height="18" fill="#262626"/>
+<text x="47.6" y="243.5" fill="#5fafff" textLength="92.4" xml:space="preserve">Shift+click</text>
+<rect x="140.0" y="230" width="344.4" height="18" fill="#262626"/>
+<text x="140.0" y="243.5" fill="#d0d0d0" textLength="344.4" xml:space="preserve">         extend the selection            </text>
+<rect x="484.4" y="230" width="50.4" height="18" fill="#262626"/>
+<text x="484.4" y="243.5" fill="#5fafff" textLength="50.4" xml:space="preserve">Ctrl+O</text>
+<rect x="534.8" y="230" width="386.4" height="18" fill="#262626"/>
+<text x="534.8" y="243.5" fill="#d0d0d0" textLength="386.4" xml:space="preserve">              open a file                     </text>
+<rect x="921.2" y="230" width="8.4" height="18" fill="#262626"/>
+<text x="921.2" y="243.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="22.4" y="248" width="8.4" height="18" fill="#262626"/>
+<text x="22.4" y="261.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="30.8" y="248" width="16.8" height="18" fill="#262626"/>
+<rect x="47.6" y="248" width="109.2" height="18" fill="#262626"/>
+<text x="47.6" y="261.5" fill="#5fafff" textLength="109.2" xml:space="preserve">column letter</text>
+<rect x="156.8" y="248" width="327.6" height="18" fill="#262626"/>
+<text x="156.8" y="261.5" fill="#d0d0d0" textLength="327.6" xml:space="preserve">       select column (twice: fit)      </text>
+<rect x="484.4" y="248" width="8.4" height="18" fill="#262626"/>
+<text x="484.4" y="261.5" fill="#5fafff" textLength="8.4" xml:space="preserve">:</text>
+<rect x="492.8" y="248" width="428.4" height="18" fill="#262626"/>
+<text x="492.8" y="261.5" fill="#d0d0d0" textLength="428.4" xml:space="preserve">                   :w :w! :o :q :q! :wq            </text>
+<rect x="921.2" y="248" width="8.4" height="18" fill="#262626"/>
+<text x="921.2" y="261.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="22.4" y="266" width="8.4" height="18" fill="#262626"/>
+<text x="22.4" y="279.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="30.8" y="266" width="16.8" height="18" fill="#262626"/>
+<rect x="47.6" y="266" width="84.0" height="18" fill="#262626"/>
+<text x="47.6" y="279.5" fill="#5fafff" textLength="84.0" xml:space="preserve">row number</text>
+<rect x="131.6" y="266" width="352.8" height="18" fill="#262626"/>
+<text x="131.6" y="279.5" fill="#d0d0d0" textLength="352.8" xml:space="preserve">          select the row                  </text>
+<rect x="484.4" y="266" width="159.6" height="18" fill="#262626"/>
+<text x="484.4" y="279.5" fill="#5fafff" textLength="159.6" xml:space="preserve">:setdecimal N [COL]</text>
+<rect x="644.0" y="266" width="277.2" height="18" fill="#262626"/>
+<text x="644.0" y="279.5" fill="#d0d0d0" textLength="277.2" xml:space="preserve"> decimals                        </text>
+<rect x="921.2" y="266" width="8.4" height="18" fill="#262626"/>
+<text x="921.2" y="279.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="22.4" y="284" width="8.4" height="18" fill="#262626"/>
+<text x="22.4" y="297.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="30.8" y="284" width="16.8" height="18" fill="#262626"/>
+<rect x="47.6" y="284" width="50.4" height="18" fill="#262626"/>
+<text x="47.6" y="297.5" fill="#5fafff" textLength="50.4" xml:space="preserve">corner</text>
+<rect x="98.0" y="284" width="378.0" height="18" fill="#262626"/>
+<text x="98.0" y="297.5" fill="#d0d0d0" textLength="378.0" xml:space="preserve">              select all                     </text>
+<rect x="476.0" y="284" width="84.0" height="18" fill="#262626"/>
+<text x="476.0" y="297.5" fill="#ffd75f" textLength="84.0" xml:space="preserve">Everywhere</text>
+<rect x="560.0" y="284" width="361.2" height="18" fill="#262626"/>
+<rect x="921.2" y="284" width="8.4" height="18" fill="#262626"/>
+<text x="921.2" y="297.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="22.4" y="302" width="8.4" height="18" fill="#262626"/>
+<text x="22.4" y="315.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="30.8" y="302" width="8.4" height="18" fill="#262626"/>
+<rect x="39.2" y="302" width="33.6" height="18" fill="#262626"/>
+<text x="39.2" y="315.5" fill="#ffd75f" textLength="33.6" xml:space="preserve">Edit</text>
+<rect x="72.8" y="302" width="411.6" height="18" fill="#262626"/>
+<rect x="484.4" y="302" width="16.8" height="18" fill="#262626"/>
+<text x="484.4" y="315.5" fill="#5fafff" textLength="16.8" xml:space="preserve">F1</text>
+<rect x="501.2" y="302" width="420.0" height="18" fill="#262626"/>
+<text x="501.2" y="315.5" fill="#d0d0d0" textLength="420.0" xml:space="preserve">                  these keys                      </text>
+<rect x="921.2" y="302" width="8.4" height="18" fill="#262626"/>
+<text x="921.2" y="315.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="22.4" y="320" width="8.4" height="18" fill="#262626"/>
+<text x="22.4" y="333.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="30.8" y="320" width="16.8" height="18" fill="#262626"/>
+<rect x="47.6" y="320" width="33.6" height="18" fill="#262626"/>
+<text x="47.6" y="333.5" fill="#5fafff" textLength="33.6" xml:space="preserve">type</text>
+<rect x="81.2" y="320" width="403.2" height="18" fill="#262626"/>
+<text x="81.2" y="333.5" fill="#d0d0d0" textLength="403.2" xml:space="preserve">                replace the cell                </text>
+<rect x="484.4" y="320" width="16.8" height="18" fill="#262626"/>
+<text x="484.4" y="333.5" fill="#5fafff" textLength="16.8" xml:space="preserve">F2</text>
+<rect x="501.2" y="320" width="420.0" height="18" fill="#262626"/>
+<text x="501.2" y="333.5" fill="#d0d0d0" textLength="420.0" xml:space="preserve">                  file browser                    </text>
+<rect x="921.2" y="320" width="8.4" height="18" fill="#262626"/>
+<text x="921.2" y="333.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="22.4" y="338" width="8.4" height="18" fill="#262626"/>
+<text x="22.4" y="351.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="30.8" y="338" width="16.8" height="18" fill="#262626"/>
+<rect x="47.6" y="338" width="42.0" height="18" fill="#262626"/>
+<text x="47.6" y="351.5" fill="#5fafff" textLength="42.0" xml:space="preserve">Enter</text>
+<rect x="89.6" y="338" width="394.8" height="18" fill="#262626"/>
+<text x="89.6" y="351.5" fill="#d0d0d0" textLength="394.8" xml:space="preserve">               edit the cell                   </text>
+<rect x="484.4" y="338" width="50.4" height="18" fill="#262626"/>
+<text x="484.4" y="351.5" fill="#5fafff" textLength="50.4" xml:space="preserve">Ctrl+E</text>
+<rect x="534.8" y="338" width="386.4" height="18" fill="#262626"/>
+<text x="534.8" y="351.5" fill="#d0d0d0" textLength="386.4" xml:space="preserve">              edit in $EDITOR                 </text>
+<rect x="921.2" y="338" width="8.4" height="18" fill="#262626"/>
+<text x="921.2" y="351.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="22.4" y="356" width="8.4" height="18" fill="#262626"/>
+<text x="22.4" y="369.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="30.8" y="356" width="16.8" height="18" fill="#262626"/>
+<rect x="47.6" y="356" width="109.2" height="18" fill="#262626"/>
+<text x="47.6" y="369.5" fill="#5fafff" textLength="109.2" xml:space="preserve">Del Backspace</text>
+<rect x="156.8" y="356" width="327.6" height="18" fill="#262626"/>
+<text x="156.8" y="369.5" fill="#d0d0d0" textLength="327.6" xml:space="preserve">       clear the cells                 </text>
+<rect x="484.4" y="356" width="50.4" height="18" fill="#262626"/>
+<text x="484.4" y="369.5" fill="#5fafff" textLength="50.4" xml:space="preserve">Ctrl+Q</text>
+<rect x="534.8" y="356" width="386.4" height="18" fill="#262626"/>
+<text x="534.8" y="369.5" fill="#d0d0d0" textLength="386.4" xml:space="preserve">              quit                            </text>
+<rect x="921.2" y="356" width="8.4" height="18" fill="#262626"/>
+<text x="921.2" y="369.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="22.4" y="374" width="8.4" height="18" fill="#262626"/>
+<text x="22.4" y="387.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="30.8" y="374" width="16.8" height="18" fill="#262626"/>
+<rect x="47.6" y="374" width="50.4" height="18" fill="#262626"/>
+<text x="47.6" y="387.5" fill="#5fafff" textLength="50.4" xml:space="preserve">Ctrl+T</text>
+<rect x="98.0" y="374" width="378.0" height="18" fill="#262626"/>
+<text x="98.0" y="387.5" fill="#d0d0d0" textLength="378.0" xml:space="preserve">              sum the numbers above          </text>
+<rect x="476.0" y="374" width="75.6" height="18" fill="#262626"/>
+<text x="476.0" y="387.5" fill="#ffd75f" textLength="75.6" xml:space="preserve">Functions</text>
+<rect x="551.6" y="374" width="369.6" height="18" fill="#262626"/>
+<rect x="921.2" y="374" width="8.4" height="18" fill="#262626"/>
+<text x="921.2" y="387.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="22.4" y="392" width="8.4" height="18" fill="#262626"/>
+<text x="22.4" y="405.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="30.8" y="392" width="16.8" height="18" fill="#262626"/>
+<rect x="47.6" y="392" width="117.6" height="18" fill="#262626"/>
+<text x="47.6" y="405.5" fill="#5fafff" textLength="117.6" xml:space="preserve">Ctrl+C  Ctrl+V</text>
+<rect x="165.2" y="392" width="756.0" height="18" fill="#262626"/>
+<text x="165.2" y="405.5" fill="#d0d0d0" textLength="756.0" xml:space="preserve">      copy, paste                     SUM AVERAGE MIN MAX COUNT COUNTA ABS ROUND ROUNDUP  </text>
+<rect x="921.2" y="392" width="8.4" height="18" fill="#262626"/>
+<text x="921.2" y="405.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="22.4" y="410" width="8.4" height="18" fill="#262626"/>
+<text x="22.4" y="423.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="30.8" y="410" width="8.4" height="18" fill="#262626"/>
+<rect x="39.2" y="410" width="184.8" height="18" fill="#262626"/>
+<text x="39.2" y="423.5" fill="#ffd75f" textLength="184.8" xml:space="preserve">While typing a formula</text>
+<rect x="224.0" y="410" width="697.2" height="18" fill="#262626"/>
+<text x="224.0" y="423.5" fill="#d0d0d0" textLength="697.2" xml:space="preserve">                               ROUNDDOWN INT SQRT MOD POWER CEILING FLOOR SIGN     </text>
+<rect x="921.2" y="410" width="8.4" height="18" fill="#262626"/>
+<text x="921.2" y="423.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="22.4" y="428" width="8.4" height="18" fill="#262626"/>
+<text x="22.4" y="441.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="30.8" y="428" width="16.8" height="18" fill="#262626"/>
+<rect x="47.6" y="428" width="109.2" height="18" fill="#262626"/>
+<text x="47.6" y="441.5" fill="#5fafff" textLength="109.2" xml:space="preserve">arrows, click</text>
+<rect x="156.8" y="428" width="764.4" height="18" fill="#262626"/>
+<text x="156.8" y="441.5" fill="#d0d0d0" textLength="764.4" xml:space="preserve">       insert a cell (Shift: range)    TRIM UPPER LOWER LEN LEFT RIGHT MID FIND CONCAT IF  </text>
+<rect x="921.2" y="428" width="8.4" height="18" fill="#262626"/>
+<text x="921.2" y="441.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="22.4" y="446" width="8.4" height="18" fill="#262626"/>
+<text x="22.4" y="459.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="30.8" y="446" width="16.8" height="18" fill="#262626"/>
+<rect x="47.6" y="446" width="16.8" height="18" fill="#262626"/>
+<text x="47.6" y="459.5" fill="#5fafff" textLength="16.8" xml:space="preserve">F2</text>
+<rect x="64.4" y="446" width="856.8" height="18" fill="#262626"/>
+<text x="64.4" y="459.5" fill="#d0d0d0" textLength="856.8" xml:space="preserve">                  arrows: move in text or pick    AND OR NOT VLOOKUP MATCH YEAR MONTH DAY DATE.       </text>
+<rect x="921.2" y="446" width="8.4" height="18" fill="#262626"/>
+<text x="921.2" y="459.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="22.4" y="464" width="8.4" height="18" fill="#262626"/>
+<text x="22.4" y="477.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="30.8" y="464" width="16.8" height="18" fill="#262626"/>
+<rect x="47.6" y="464" width="50.4" height="18" fill="#262626"/>
+<text x="47.6" y="477.5" fill="#5fafff" textLength="50.4" xml:space="preserve">Ctrl+R</text>
+<rect x="98.0" y="464" width="823.2" height="18" fill="#262626"/>
+<text x="98.0" y="477.5" fill="#d0d0d0" textLength="823.2" xml:space="preserve">              pick a range                    Other sheets: Name!A1, Name!A1:B2                   </text>
+<rect x="921.2" y="464" width="8.4" height="18" fill="#262626"/>
+<text x="921.2" y="477.5" fill="#5fafff" textLength="8.4" xml:space="preserve">│</text>
+<rect x="22.4" y="482" width="907.2" height="18" fill="#262626"/>
+<text x="22.4" y="495.5" fill="#5fafff" textLength="907.2" xml:space="preserve">╰ any key closes ──────────────────────────────────────────────────────────────────────────────────────────╯</text>
+<text x="14.0" y="513.5" fill="#808080" textLength="42.0" xml:space="preserve">  25 </text>
+<text x="14.0" y="531.5" fill="#808080" textLength="42.0" xml:space="preserve">  26 </text>
+<rect x="14.0" y="536" width="58.8" height="18" fill="#5fafff"/>
+<text x="14.0" y="549.5" fill="#000000" textLength="58.8" xml:space="preserve" font-weight="bold"> SHEET </text>
+<rect x="72.8" y="536" width="33.6" height="18" fill="#4e4e4e"/>
+<text x="72.8" y="549.5" fill="#ffffff" textLength="33.6" xml:space="preserve"> A1 </text>
+<rect x="106.4" y="536" width="8.4" height="18" fill="#303030"/>
+<rect x="114.8" y="536" width="42.0" height="18" fill="#303030"/>
+<text x="114.8" y="549.5" fill="#5fafff" textLength="42.0" xml:space="preserve">Enter</text>
+<rect x="156.8" y="536" width="58.8" height="18" fill="#303030"/>
+<text x="156.8" y="549.5" fill="#d0d0d0" textLength="58.8" xml:space="preserve"> edit  </text>
+<rect x="215.6" y="536" width="16.8" height="18" fill="#303030"/>
+<text x="215.6" y="549.5" fill="#5fafff" textLength="16.8" xml:space="preserve">^S</text>
+<rect x="232.4" y="536" width="58.8" height="18" fill="#303030"/>
+<text x="232.4" y="549.5" fill="#d0d0d0" textLength="58.8" xml:space="preserve"> save  </text>
+<rect x="291.2" y="536" width="16.8" height="18" fill="#303030"/>
+<text x="291.2" y="549.5" fill="#5fafff" textLength="16.8" xml:space="preserve">^F</text>
+<rect x="308.0" y="536" width="75.6" height="18" fill="#303030"/>
+<text x="308.0" y="549.5" fill="#d0d0d0" textLength="75.6" xml:space="preserve"> search  </text>
+<rect x="383.6" y="536" width="16.8" height="18" fill="#303030"/>
+<text x="383.6" y="549.5" fill="#5fafff" textLength="16.8" xml:space="preserve">^T</text>
+<rect x="400.4" y="536" width="50.4" height="18" fill="#303030"/>
+<text x="400.4" y="549.5" fill="#d0d0d0" textLength="50.4" xml:space="preserve"> sum  </text>
+<rect x="450.8" y="536" width="16.8" height="18" fill="#303030"/>
+<text x="450.8" y="549.5" fill="#5fafff" textLength="16.8" xml:space="preserve">^C</text>
+<rect x="467.6" y="536" width="58.8" height="18" fill="#303030"/>
+<text x="467.6" y="549.5" fill="#d0d0d0" textLength="58.8" xml:space="preserve"> copy  </text>
+<rect x="526.4" y="536" width="16.8" height="18" fill="#303030"/>
+<text x="526.4" y="549.5" fill="#5fafff" textLength="16.8" xml:space="preserve">^V</text>
+<rect x="543.2" y="536" width="67.2" height="18" fill="#303030"/>
+<text x="543.2" y="549.5" fill="#d0d0d0" textLength="67.2" xml:space="preserve"> paste  </text>
+<rect x="610.4" y="536" width="25.2" height="18" fill="#303030"/>
+<text x="610.4" y="549.5" fill="#5fafff" textLength="25.2" xml:space="preserve">Tab</text>
+<rect x="635.6" y="536" width="67.2" height="18" fill="#303030"/>
+<text x="635.6" y="549.5" fill="#d0d0d0" textLength="67.2" xml:space="preserve"> sheet  </text>
+<rect x="702.8" y="536" width="16.8" height="18" fill="#303030"/>
+<text x="702.8" y="549.5" fill="#5fafff" textLength="16.8" xml:space="preserve">^O</text>
+<rect x="719.6" y="536" width="142.8" height="18" fill="#303030"/>
+<text x="719.6" y="549.5" fill="#d0d0d0" textLength="142.8" xml:space="preserve"> open            </text>
+<rect x="862.4" y="536" width="75.6" height="18" fill="#4e4e4e"/>
+<text x="862.4" y="549.5" fill="#5fd7ff" textLength="75.6" xml:space="preserve"> F1 help </text>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 952 280" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14">
+<rect width="100%" height="100%" rx="8" fill="#1c1c1c"/>
+<rect x="14.0" y="14" width="33.6" height="18" fill="#5fafff"/>
+<text x="14.0" y="27.5" fill="#000000" textLength="33.6" xml:space="preserve" font-weight="bold"> qv </text>
+<rect x="47.6" y="14" width="890.4" height="18" fill="#303030"/>
+<text x="47.6" y="27.5" fill="#d0d0d0" textLength="890.4" xml:space="preserve"> src/main.rs                                                                                       source </text>
+<text x="14.0" y="45.5" fill="#808080" textLength="67.2" xml:space="preserve">   1   │</text>
+<text x="89.6" y="45.5" fill="#66d9ef" textLength="25.2" xml:space="preserve">mod</text>
+<text x="123.2" y="45.5" fill="#a6e22e" textLength="42.0" xml:space="preserve">store</text>
+<text x="165.2" y="45.5" fill="#f8f8f2" textLength="8.4" xml:space="preserve">;</text>
+<text x="14.0" y="63.5" fill="#808080" textLength="67.2" xml:space="preserve">   2   │</text>
+<text x="14.0" y="81.5" fill="#808080" textLength="67.2" xml:space="preserve">   3   │</text>
+<text x="89.6" y="81.5" fill="#66d9ef" textLength="16.8" xml:space="preserve">fn</text>
+<text x="114.8" y="81.5" fill="#a6e22e" textLength="33.6" xml:space="preserve">main</text>
+<text x="148.4" y="81.5" fill="#f8f8f2" textLength="33.6" xml:space="preserve">() {</text>
+<text x="14.0" y="99.5" fill="#808080" textLength="67.2" xml:space="preserve">   4   │</text>
+<text x="123.2" y="99.5" fill="#66d9ef" textLength="25.2" xml:space="preserve">let</text>
+<text x="148.4" y="99.5" fill="#f8f8f2" textLength="58.8" xml:space="preserve"> items </text>
+<text x="207.2" y="99.5" fill="#f92672" textLength="8.4" xml:space="preserve">=</text>
+<text x="215.6" y="99.5" fill="#f8f8f2" textLength="109.2" xml:space="preserve"> store::load(</text>
+<text x="324.8" y="99.5" fill="#e6db74" textLength="84.0" xml:space="preserve">&quot;items.db&quot;</text>
+<text x="408.8" y="99.5" fill="#f8f8f2" textLength="16.8" xml:space="preserve">);</text>
+<text x="14.0" y="117.5" fill="#808080" textLength="67.2" xml:space="preserve">   5   │</text>
+<text x="123.2" y="117.5" fill="#f92672" textLength="25.2" xml:space="preserve">for</text>
+<text x="148.4" y="117.5" fill="#f8f8f2" textLength="50.4" xml:space="preserve"> item </text>
+<text x="198.8" y="117.5" fill="#f92672" textLength="16.8" xml:space="preserve">in</text>
+<text x="224.0" y="117.5" fill="#f92672" textLength="8.4" xml:space="preserve">&amp;</text>
+<text x="232.4" y="117.5" fill="#f8f8f2" textLength="58.8" xml:space="preserve">items {</text>
+<text x="14.0" y="135.5" fill="#808080" textLength="67.2" xml:space="preserve">   6   │</text>
+<text x="89.6" y="135.5" fill="#f8f8f2" textLength="142.8" xml:space="preserve">        println!(</text>
+<text x="232.4" y="135.5" fill="#e6db74" textLength="8.4" xml:space="preserve">&quot;</text>
+<text x="240.8" y="135.5" fill="#be84ff" textLength="50.4" xml:space="preserve">{item}</text>
+<text x="291.2" y="135.5" fill="#e6db74" textLength="8.4" xml:space="preserve">&quot;</text>
+<text x="299.6" y="135.5" fill="#f8f8f2" textLength="16.8" xml:space="preserve">);</text>
+<text x="14.0" y="153.5" fill="#808080" textLength="67.2" xml:space="preserve">   7   │</text>
+<text x="89.6" y="153.5" fill="#f8f8f2" textLength="42.0" xml:space="preserve">    }</text>
+<text x="14.0" y="171.5" fill="#808080" textLength="67.2" xml:space="preserve">   8   │</text>
+<text x="89.6" y="171.5" fill="#f8f8f2" textLength="8.4" xml:space="preserve">}</text>
+<text x="14.0" y="189.5" fill="#808080" textLength="67.2" xml:space="preserve">   9   │</text>
+<text x="14.0" y="207.5" fill="#808080" textLength="67.2" xml:space="preserve">  10   │</text>
+<text x="89.6" y="207.5" fill="#75715e" textLength="84.0" xml:space="preserve">// changed</text>
+<rect x="14.0" y="248" width="50.4" height="18" fill="#5fafff"/>
+<text x="14.0" y="261.5" fill="#000000" textLength="50.4" xml:space="preserve" font-weight="bold"> VIEW </text>
+<rect x="64.4" y="248" width="50.4" height="18" fill="#4e4e4e"/>
+<text x="64.4" y="261.5" fill="#ffffff" textLength="50.4" xml:space="preserve"> 1/10 </text>
+<rect x="114.8" y="248" width="8.4" height="18" fill="#303030"/>
+<rect x="123.2" y="248" width="8.4" height="18" fill="#303030"/>
+<text x="123.2" y="261.5" fill="#5fafff" textLength="8.4" xml:space="preserve">s</text>
+<rect x="131.6" y="248" width="58.8" height="18" fill="#303030"/>
+<text x="131.6" y="261.5" fill="#d0d0d0" textLength="58.8" xml:space="preserve"> view  </text>
+<rect x="190.4" y="248" width="16.8" height="18" fill="#303030"/>
+<text x="190.4" y="261.5" fill="#5fafff" textLength="16.8" xml:space="preserve">^F</text>
+<rect x="207.2" y="248" width="75.6" height="18" fill="#303030"/>
+<text x="207.2" y="261.5" fill="#d0d0d0" textLength="75.6" xml:space="preserve"> search  </text>
+<rect x="282.8" y="248" width="8.4" height="18" fill="#303030"/>
+<text x="282.8" y="261.5" fill="#5fafff" textLength="8.4" xml:space="preserve">n</text>
+<rect x="291.2" y="248" width="58.8" height="18" fill="#303030"/>
+<text x="291.2" y="261.5" fill="#d0d0d0" textLength="58.8" xml:space="preserve"> next  </text>
+<rect x="350.0" y="248" width="8.4" height="18" fill="#303030"/>
+<text x="350.0" y="261.5" fill="#5fafff" textLength="8.4" xml:space="preserve">e</text>
+<rect x="358.4" y="248" width="58.8" height="18" fill="#303030"/>
+<text x="358.4" y="261.5" fill="#d0d0d0" textLength="58.8" xml:space="preserve"> edit  </text>
+<rect x="417.2" y="248" width="8.4" height="18" fill="#303030"/>
+<text x="417.2" y="261.5" fill="#5fafff" textLength="8.4" xml:space="preserve">r</text>
+<rect x="425.6" y="248" width="75.6" height="18" fill="#303030"/>
+<text x="425.6" y="261.5" fill="#d0d0d0" textLength="75.6" xml:space="preserve"> reload  </text>
+<rect x="501.2" y="248" width="25.2" height="18" fill="#303030"/>
+<text x="501.2" y="261.5" fill="#5fafff" textLength="25.2" xml:space="preserve">Esc</text>
+<rect x="526.4" y="248" width="58.8" height="18" fill="#303030"/>
+<text x="526.4" y="261.5" fill="#d0d0d0" textLength="58.8" xml:space="preserve"> back  </text>
+<rect x="585.2" y="248" width="8.4" height="18" fill="#303030"/>
+<text x="585.2" y="261.5" fill="#5fafff" textLength="8.4" xml:space="preserve">q</text>
+<rect x="593.6" y="248" width="268.8" height="18" fill="#303030"/>
+<text x="593.6" y="261.5" fill="#d0d0d0" textLength="268.8" xml:space="preserve"> quit                           </text>
+<rect x="862.4" y="248" width="75.6" height="18" fill="#4e4e4e"/>
+<text x="862.4" y="261.5" fill="#5fd7ff" textLength="75.6" xml:space="preserve"> F1 help </text>
+</svg>
