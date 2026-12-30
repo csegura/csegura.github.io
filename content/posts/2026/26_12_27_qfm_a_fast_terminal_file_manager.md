@@ -4,6 +4,7 @@ date = 2026-12-27
 tags = ['qfm', 'rust', 'terminal', 'tui', 'linux', 'wsl']
 image = "/images/qfm/screenshot.svg"
 description = "qfm is a terminal file manager written in Rust: fuzzy filter, preview, git marks, search inside files, safe copy, move and trash, and a shell that follows you to the folder you leave."
+lastmod = 2026-12-30
 draft = false
 +++
 
@@ -77,6 +78,17 @@ Press `?` inside qfm to see all keys:
 The screenshots in this post come from the real program, on a demo folder.
 
 It needs Linux or WSL. Some features use other programs when they exist: `git`, `rg`, `bat`, `zoxide`, and `code` for VS Code.
+
+## Coming next: other programs for some files
+
+A file manager cannot show every kind of file. I am adding `view` lines to `keys.conf`, so that Enter opens some extensions in another program and qfm comes back when you close it:
+
+```text
+view csv tsv xlsx docx = qv
+view db sqlite sqlite3 = qsql
+```
+
+Ctrl+E still opens the editor, and a content search result still opens the editor at its line. The first line uses [qv]({{< ref "26_12_28_qv_view_and_edit_documents_and_spreadsheets.md" >}}), my viewer for documents and spreadsheets. This is not in release 0.2.1 yet.
 
 ## What is not done
 

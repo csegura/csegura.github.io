@@ -3,7 +3,8 @@ title = 'EPUB Editor: Edit and Read Ebooks in Your Browser'
 date = 2026-12-28
 tags = ['epub', 'svelte', 'typescript', 'tiptap', 'cloudflare', 'pdf', 'ebooks']
 image = "/images/epub_editor/editor.webp"
-description = "EPUB Editor is a web app that opens, edits, reads and saves EPUB books, and converts text PDFs to EPUB. Everything runs in the browser and no file is uploaded."
+description = "EPUB Editor is a web app that opens, edits, reads and saves EPUB books, converts text PDFs and Markdown to EPUB, and exports to Markdown. Everything runs in the browser and no file is uploaded."
+lastmod = 2026-12-30
 draft = false
 +++
 
@@ -12,6 +13,8 @@ I have built **EPUB Editor**, a web app to open an EPUB book, fix it, read it an
 The main point is privacy: **everything runs in your browser.** The book is read, edited and written on your computer, and no file is uploaded to a server. The site is only static files.
 
 ![The editor: the chapters on the left, the text in the middle and the find and replace bar open.](/images/epub_editor/editor.webp)
+
+*Update of 30 December 2026: autosave and drafts, a Tools tab for bulk clean-up, tables in the editor, and Markdown import and export. See [What changed after the first version](#what-changed-after-the-first-version).*
 
 ## Why I made it
 
@@ -26,7 +29,11 @@ Ebooks from many sources have small errors: a page marker such as "Page 1 of 254
 - **Edits the metadata and the cover.**
 - **Reads the book** in a page view, with two columns on a wide screen, a bar of progress, a table of contents and a size of text that you can change. You can check the whole book before you save it.
 - **Converts a PDF to EPUB,** if the PDF has text. See the limits below.
+- **Imports and exports Markdown.** You can open a `.md` file, or a `.zip` with a Markdown file and its images, and write a book outside the app. The export is one Markdown file, or a zip with the images when there are any.
 - **Has a light and a dark theme.** The reader also changes the colors of the book in the dark theme, because many books expect a white page.
+
+- **Cleans a whole book at once.** The Tools tab removes all images, empty paragraphs, links or custom styling in every chapter, with one level of undo.
+- **Keeps your work.** The app saves an unsaved book as a draft in your browser, and offers to resume it when you come back.
 
 ![The Contents tab: the depth of the index, the buttons to rebuild it and to create a contents page, and one line for each entry.](/images/epub_editor/contents.webp)
 
@@ -34,9 +41,18 @@ Ebooks from many sources have small errors: a page marker such as "Page 1 of 254
 
 The screenshots use a short story that I invented for the demo, so that no real book is shown.
 
+## What changed after the first version
+
+- **Autosave.** A crash or a closed tab lost all the work of an editing session. Now the book is saved to IndexedDB, which is storage inside your browser, and the app offers to resume it. The drafts stay on your computer, so the files still never leave it.
+- **Bulk clean-up.** Cleaning a converted book chapter by chapter was slow. The Tools tab does the same job for all chapters in one step.
+- **Page markers on PDF import.** The conversion now removes lines with a page marker anywhere on a PDF page, not only in the margins, and joins the sentence that the marker interrupted. A bare number is removed only when it is part of a series of numbers, so that numbers in the content stay.
+- **Markdown.** Import sanitizes raw HTML with DOMPurify, because the Markdown parser (marked) does not. The export uses turndown with its GitHub-style tables plugin, and I did not write my own converter.
+- **Tables in the editor.** A chapter that I edited lost the layout of its tables. The editor now has table nodes with plain output, because the default output adds column widths and styles that the book never had. A table with a short row is completed before the editor loads it, because the editor's own repair adds the missing cells on the left and moves the values to the wrong column. `sup` and `sub` are kept too: without them `10<sup>6</sup>` became `106`.
+- **The start page** scrolls with the scrollbar of the browser, and the tabs of the header no longer cover the buttons of the toolbar.
+
 ## How it is built
 
-The app is Svelte 5 with TypeScript and Vite, without a framework for routing. It is about 3,900 lines, without the tests. The EPUB container is read and written with JSZip. The deploy is a static site on Cloudflare Workers, with no Worker script, because there is no server work to do.
+The app is Svelte 5 with TypeScript and Vite, without a framework for routing. It was about 3,900 lines (without the tests) at the first version. The EPUB container is read and written with JSZip. The deploy is a static site on Cloudflare Workers, with no Worker script, because there is no server work to do.
 
 Some decisions that I would like to explain:
 
